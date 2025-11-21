@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/custom.css" />
+  <link rel="stylesheet" href="css/fonts.css" />
+  <link rel="stylesheet" href="css/general.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/burger.css" />
+  <link rel="stylesheet" href="css/cards.css" />
+  <link rel="stylesheet" href="css/forms.css" />
+  <link rel="icon" type="image/png" href="img/fav.png" />
+  <title>Emergency Site</title>
+</head>
+
+<body id="register">
+  <header>
+    <nav>
+      <a href="index.html" id="logotype-wrapper" class="logo">
+        <img src="img/logo.png" alt="">
+      </a>
+
+      <ul class="menu">
+        <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
+        <li><a class="menuItem" href="register.html">Indberet</a></li>
+      </ul>
+      <!-- <button class="burger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button> -->
+    </nav>
+    <h1 class="udfyld-formularen">UDFYLD FORMULAREN</h1>
+    <button id="theme-toggle" class="theme-toggle" aria-label="Skift tema">
+      <span class="icon sun">☀️</span>
+      <span class="icon moon">🌙</span>
+      <span class="toggle-indicator"></span>
+    </button>
+  </header>
+
+  <main>
+    <div>
+      <!-- <h1 class="udfyld-formularen">UDFYLD FORMULAREN</h1> -->
+      <!-- <button id="theme-toggle" class="theme-toggle" aria-label="Skift tema">
+        <span class="icon sun">☀️</span>
+        <span class="icon moon">🌙</span>
+        <span class="toggle-indicator"></span>
+      </button> -->
+      <section id="form-section">
+        <article id="form-info">
+          <!-- <h2>Overskrift</h2>
+            <p>Tekst</p> -->
+        </article>
+
+
+        <div class="form-wrapper">
+          <form id="webform" novalidate>
+            <div class="form-container">
+              <div class="form-section">
+                <h2 class="form-title">Gå videre med tilmeldingen</h2>
+                <input type="text" class="input-felt" placeholder="NAVN OG EFTERNAVN" name="navn" required>
+                <input type="email" class="input-felt" placeholder="EMAIL (skal indeholde @)" name="email" required>
+                <input type="tel" class="input-felt" placeholder="TLF NR (8 cifre)" name="telefon" pattern="[0-9]{8}"
+                  required>
+                <input type="text" class="input-felt" placeholder="BY" name="by" required>
+
+                <button type="button" class="nyhedsbrev-knap">TILMELD DIG NYHEDSBREV</button>
+                <p id="tilmeld-besked" class="form-besked"></p>
+              </div>
+            </div>
+          </form>
+
+          <section id="form-summary">
+            <div class="summary-box">
+              <table class="summary-table">
+                <tr>
+                  <td class="summary-cell">Navn</td>
+                  <td class="summary-cell" id="sum-navn">-</td>
+                </tr>
+                <tr>
+                  <td class="summary-cell">Email</td>
+                  <td class="summary-cell" id="sum-email">-</td>
+                </tr>
+                <tr>
+                  <td class="summary-cell">Telefon</td>
+                  <td class="summary-cell" id="sum-telefon">-</td>
+                </tr>
+                <tr>
+                  <td class="summary-cell">By</td>
+                  <td class="summary-cell" id="sum-by">-</td>
+                </tr>
+              </table>
+              <!-- <div><img src="img/formspicpic.jpg" alt="" class="formspic"></div> -->
+            </div>
+
+
+          </section>
+
+
+        </div>
+    </div>
+
+  </main>
+  <footer>
+    <nav class="some">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+    <nav class="another">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+    <nav class="yetanother">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+  </footer>
+  <script src="js/burger.js"></script>
+  <script src="js/forms.js"></script>
+  <script src="js/darkmode.js"></script>
+  <!-- <script src="js/main.js"></script> -->
+</body>
+
+</html>
